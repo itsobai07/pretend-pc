@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pretend-pc"
+version = "0.1.0"
+description = "A make-believe computer for testing AI assistants that use a PC, without touching a real one."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Obai Al Samman" }]
+keywords = ["ai-agents", "testing", "computer-use", "desktop-automation", "safety"]
+
+[project.urls]
+Homepage = "https://github.com/itsobai07/pretend-pc"
+
+[tool.setuptools]
+py-modules = ["pretend_pc"]
