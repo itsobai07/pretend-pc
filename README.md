@@ -1,17 +1,19 @@
 # pretend-pc
 
+![A small robot practises on a computer made of cardboard. An Update window springs up in front of it. The real laptop stands beside it, safe under a glass dome.](docs/images/pretend-pc.webp)
+
 **A make-believe computer for testing AI assistants that use a PC, without touching a real one.**
 
 [![tests](https://github.com/itsobai07/pretend-pc/actions/workflows/test.yml/badge.svg)](https://github.com/itsobai07/pretend-pc/actions/workflows/test.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+While I built [Nexus](https://github.com/itsobai07/nexus), an assistant that really uses my PC, I needed to know what it does when things go wrong. Trying that on my own computer means a mistake deletes my own files. A virtual machine is safe, but heavy and slow.
+
+## Quick start
+
 ```bash
 pip install git+https://github.com/itsobai07/pretend-pc
 ```
-
-<p align="center"><img src="docs/images/pretend-pc.webp" alt="A small robot practises on a computer made of cardboard. An Update window springs up in front of it. The real laptop stands beside it, safe under a glass dome." width="100%"></p>
-
-While I built [Nexus](https://github.com/itsobai07/nexus), an assistant that really uses my PC, I needed to know what it does when things go wrong. Trying that on my own computer means a mistake deletes my own files. A virtual machine is safe, but heavy and slow.
 
 pretend-pc is one Python file without dependencies. A test starts in milliseconds:
 
